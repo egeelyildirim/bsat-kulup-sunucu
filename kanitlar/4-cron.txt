@@ -1,0 +1,2 @@
+*/5 * * * * /home/ege/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 ege ege 516 Dec 16 16:03 duyuru.sh
