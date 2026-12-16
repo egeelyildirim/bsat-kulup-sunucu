@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 ege ege 606 Dec 16 16:05 kulup-2026-12-16.tar.gz
+srv/kulup/
+srv/kulup/index.html
